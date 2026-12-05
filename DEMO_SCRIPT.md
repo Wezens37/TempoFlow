@@ -1,3 +1,7 @@
+# Personal Mobility upgrade — demo addendum
+
+Show the live journey planner, save two public landmarks as favorites, set a recurring commute and open it again. Add a local pothole report and show how nearby reports are listed in route comparisons; a similar-duration alternative may be preferred without inventing delays. Demonstrate the equal-time message and latest feasible departure. Only if you complete the cloud setup and verify real delivery, demonstrate a received daily notification. The Ridge model predicts traffic counts; TomTom supplies route estimates and the planner applies transparent optimization.
+
 # Expository video — approximately 2 minutes
 
 Record actual interactions in the running website. The included silent visual walkthrough uses screenshots of the running UI; add your own narration and live interaction to satisfy the demonstration requirement. Use this as a guide, not a claim of your own unaided work. Disclose AI assistance according to contest rules.

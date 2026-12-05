@@ -1,1 +1,19 @@
-{"name":"tempoflow","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"node server.mjs","test":"node --test tests/*.test.mjs","build":"node build.mjs","preview":"node server.mjs dist"},"engines":{"node":">=18"}}
+{
+  "name": "tempoflow",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build": "node build.mjs",
+    "preview": "node server.mjs dist",
+    "push:keys": "node push-keys.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "web-push": "3.6.7"
+  }
+}

@@ -5,6 +5,9 @@
   "functions": {
     "api/traffic.js": {
       "maxDuration": 60
+    },
+    "api/community.js": {
+      "maxDuration": 60
     }
   }
 }

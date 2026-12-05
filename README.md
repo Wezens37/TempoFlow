@@ -1,3 +1,7 @@
+# TempoFlow Personal Mobility (v2)
+
+**Latest release:** Read [LIVE_SETUP.md](LIVE_SETUP.md) first. It supersedes the older installation and feature descriptions below. Adds local saved places, one recurring commute, optional shared reports, hazard-aware route comparisons, and an optional background push service requiring Supabase, Web Push keys and a scheduler. No live cloud or notification end-to-end test has been performed.
+
 # TempoFlow — mobility intelligence for Cupertino
 
 A research prototype for choosing departure windows and exploring traffic-demand interventions for school, work, and other peak travel. Historical traffic evidence is combined with a locally trained traffic-count model and explicit, adjustable travel-time assumptions. No live traffic, route-specific ETA, or measured holiday forecast is claimed.
