@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+__pycache__/
+.DS_Store
+
+!.env.example
+.venv/
+.env
+.env.local
+.env.*.local
+node_modules/
+.vercel/
