@@ -1,0 +1,333 @@
+{
+  "model": "Ridge \u03b1=1",
+  "comparison": [
+    {
+      "name": "Ridge \u03b1=1",
+      "cvMAE": 38.125888036323545
+    },
+    {
+      "name": "Ridge \u03b1=10",
+      "cvMAE": 68.87569749990361
+    },
+    {
+      "name": "Random forest d=2",
+      "cvMAE": 69.44779620748186
+    },
+    {
+      "name": "Random forest d=4",
+      "cvMAE": 69.53764598161553
+    },
+    {
+      "name": "Gradient boost d=1",
+      "cvMAE": 63.86407821485783
+    },
+    {
+      "name": "Gradient boost d=2",
+      "cvMAE": 65.20034553456793
+    }
+  ],
+  "metrics": {
+    "mae": 100.79814951384674,
+    "rmse": 127.60473288232627,
+    "r2": 0.13131122378957416,
+    "within20": 0.6666666666666666,
+    "n": 12
+  },
+  "baseline": {
+    "mae": 137.83333333333334,
+    "rmse": 192.44144130964446,
+    "r2": -0.9757311479782749,
+    "within20": 0.5,
+    "n": 12
+  },
+  "extraWindow": {
+    "mae": 180.63345303377082,
+    "rmse": 209.21283085619197,
+    "r2": -3.051237087264454,
+    "within20": 0.25,
+    "n": 8
+  },
+  "observations": 72,
+  "trainingTargets": 36,
+  "testTargets": 12,
+  "calibrationCount": 16,
+  "export": {
+    "type": "linear",
+    "coef": [
+      0.01477358275421044,
+      -0.1546135232206057,
+      -0.196535860052605,
+      0.02491967773083821
+    ],
+    "intercept": 2.5013080368868543
+  },
+  "series": [
+    {
+      "id": "mary",
+      "name": "Cupertino \u00b7 Stevens Creek / Mary",
+      "phase": "AM",
+      "date": "2025-10-07",
+      "start": 420,
+      "counts": [
+        218,
+        234,
+        296,
+        350,
+        523,
+        604,
+        498,
+        558,
+        430,
+        548,
+        533,
+        509
+      ]
+    },
+    {
+      "id": "mary",
+      "name": "Cupertino \u00b7 Stevens Creek / Mary",
+      "phase": "PM",
+      "date": "2025-10-07",
+      "start": 960,
+      "counts": [
+        739,
+        590,
+        659,
+        678,
+        710,
+        726,
+        667,
+        717,
+        618,
+        755,
+        577,
+        399
+      ]
+    },
+    {
+      "id": "i880",
+      "name": "San Jose \u00b7 Stevens Creek / I-880 SB",
+      "phase": "AM",
+      "date": "2019 study",
+      "start": 420,
+      "counts": [
+        787,
+        866,
+        968,
+        1017,
+        1019,
+        1073,
+        1015,
+        1029
+      ]
+    },
+    {
+      "id": "i880",
+      "name": "San Jose \u00b7 Stevens Creek / I-880 SB",
+      "phase": "PM",
+      "date": "2019 study",
+      "start": 960,
+      "counts": [
+        1071,
+        1074,
+        1071,
+        1111,
+        1076,
+        1118,
+        1163,
+        1150
+      ]
+    },
+    {
+      "id": "winchester",
+      "name": "San Jose \u00b7 Winchester / Tisch",
+      "phase": "AM",
+      "date": "2019 study",
+      "start": 420,
+      "counts": [
+        615,
+        724,
+        796,
+        863,
+        840,
+        808,
+        807,
+        922
+      ]
+    },
+    {
+      "id": "winchester",
+      "name": "San Jose \u00b7 Winchester / Tisch",
+      "phase": "PM",
+      "date": "2019 study",
+      "start": 960,
+      "counts": [
+        647,
+        674,
+        690,
+        773,
+        815,
+        759,
+        809,
+        719
+      ]
+    },
+    {
+      "id": "moorpark",
+      "name": "San Jose \u00b7 Moorpark / I-280 SB",
+      "phase": "AM",
+      "date": "2019 study",
+      "start": 420,
+      "counts": [
+        362,
+        417,
+        491,
+        638,
+        608,
+        628,
+        519,
+        572
+      ]
+    },
+    {
+      "id": "moorpark",
+      "name": "San Jose \u00b7 Moorpark / I-280 SB",
+      "phase": "PM",
+      "date": "2019 study",
+      "start": 960,
+      "counts": [
+        448,
+        447,
+        484,
+        500,
+        536,
+        536,
+        558,
+        542
+      ]
+    }
+  ],
+  "testRows": [
+    {
+      "phase": "AM",
+      "index": 2,
+      "actual": 296,
+      "predicted": 331.4114194462746
+    },
+    {
+      "phase": "AM",
+      "index": 3,
+      "actual": 350,
+      "predicted": 334.75024914872614
+    },
+    {
+      "phase": "AM",
+      "index": 4,
+      "actual": 523,
+      "predicted": 338.08907885117765
+    },
+    {
+      "phase": "AM",
+      "index": 5,
+      "actual": 604,
+      "predicted": 341.4279085536292
+    },
+    {
+      "phase": "AM",
+      "index": 6,
+      "actual": 498,
+      "predicted": 344.7667382560808
+    },
+    {
+      "phase": "AM",
+      "index": 7,
+      "actual": 558,
+      "predicted": 348.1055679585323
+    },
+    {
+      "phase": "AM",
+      "index": 8,
+      "actual": 430,
+      "predicted": 351.4443976609839
+    },
+    {
+      "phase": "AM",
+      "index": 9,
+      "actual": 548,
+      "predicted": 354.7832273634355
+    },
+    {
+      "phase": "AM",
+      "index": 10,
+      "actual": 533,
+      "predicted": 358.12205706588696
+    },
+    {
+      "phase": "AM",
+      "index": 11,
+      "actual": 509,
+      "predicted": 361.4608867683386
+    },
+    {
+      "phase": "PM",
+      "index": 2,
+      "actual": 659,
+      "predicted": 726.3417052309067
+    },
+    {
+      "phase": "PM",
+      "index": 3,
+      "actual": 678,
+      "predicted": 736.1587509710795
+    },
+    {
+      "phase": "PM",
+      "index": 4,
+      "actual": 710,
+      "predicted": 745.9757967112522
+    },
+    {
+      "phase": "PM",
+      "index": 5,
+      "actual": 726,
+      "predicted": 755.7928424514251
+    },
+    {
+      "phase": "PM",
+      "index": 6,
+      "actual": 667,
+      "predicted": 765.609888191598
+    },
+    {
+      "phase": "PM",
+      "index": 7,
+      "actual": 717,
+      "predicted": 775.4269339317708
+    },
+    {
+      "phase": "PM",
+      "index": 8,
+      "actual": 618,
+      "predicted": 785.2439796719437
+    },
+    {
+      "phase": "PM",
+      "index": 9,
+      "actual": 755,
+      "predicted": 795.0610254121165
+    },
+    {
+      "phase": "PM",
+      "index": 10,
+      "actual": 577,
+      "predicted": 804.8780711522893
+    },
+    {
+      "phase": "PM",
+      "index": 11,
+      "actual": 399,
+      "predicted": 814.695116892462
+    }
+  ],
+  "source": "Cupertino Mary Avenue LTA 2025; regional CEQAnet 2019 traffic count tables."
+}
